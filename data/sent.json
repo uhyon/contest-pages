@@ -19,6 +19,11 @@
   "sent_at": "2026-11-02",
   "title": "국부펀드 KIC, AI 에이전트 공모전"
  },
+ "https://dorahacks.io/hackathon/hskchainseoul/detail": {
+  "end_date": "2026-12-03",
+  "sent_at": "2026-11-26",
+  "title": "HSK Chain Horizon Hackathon · Seoul"
+ },
  "https://edu.bccard.ai/contest": {
   "end_date": "2026-12-03",
   "sent_at": "2026-11-19",
@@ -38,6 +43,11 @@
   "end_date": "2026-11-29",
   "sent_at": "2026-11-23",
   "title": "2026 INNO-CODER AI HACKATHON"
+ },
+ "https://forwardthon.com": {
+  "end_date": "2026-11-30",
+  "sent_at": "2026-11-26",
+  "title": "ForwardThon 2026 — 기업의 숫자를 바꾸는 FDE 해커톤"
  },
  "https://hackon.kr/e/002e1704": {
   "end_date": "2026-11-16",
@@ -68,6 +78,11 @@
   "end_date": "2026-10-30",
   "sent_at": "2026-10-29",
   "title": "c0mpiled-17: Seoul"
+ },
+ "https://luma.com/pcd9sjr8": {
+  "end_date": "2026-11-29",
+  "sent_at": "2026-11-26",
+  "title": "Build with Qwen: AutoRAG Hackathon 2026"
  },
  "https://luma.com/vc6rmvaz": {
   "end_date": "2026-11-21",
@@ -113,5 +128,15 @@
   "end_date": "2026-11-20",
   "sent_at": "2026-11-16",
   "title": "2026 성평등 AI 벤치마크 챌린지"
+ },
+ "https://www.orangepark.or.kr/articles/a8345675": {
+  "end_date": "2026-12-01",
+  "sent_at": "2026-11-26",
+  "title": "오렌지파크 해커톤 | 아이디어를 MVP로, 첫 고객을 만나기"
+ },
+ "https://www.ssgsag.kr/posters/29549": {
+  "end_date": "2026-12-01",
+  "sent_at": "2026-11-26",
+  "title": "[한국체육산업개발] 공공데이터 활용 경진대회"
  }
 }
