@@ -1,4 +1,14 @@
 {
+ "https://aifactory.space/ko/competitions/9326": {
+  "end_date": "2026-12-21",
+  "sent_at": "2026-12-10",
+  "title": "2026 LangChain Personal Agent Hackathon"
+ },
+ "https://bdai.co.kr/lectures/contest/18": {
+  "end_date": "2027-01-10",
+  "sent_at": "2026-12-10",
+  "title": "2027 제 2회 Superb AI X BDAI Vision AI Hackathon"
+ },
  "https://bigtori.kalis.or.kr/contest/ai-idea-contest": {
   "end_date": "2026-12-10",
   "sent_at": "2026-12-04",
@@ -14,6 +24,11 @@
   "sent_at": "2026-12-04",
   "title": "2026 AI학과 공모전 「일상의 편리를 위한 AI서비스개발」 (세종사이버대학교)"
  },
+ "https://compete.parsewave.ai/starlight-arena/?ref=dev-event": {
+  "end_date": "2026-12-13",
+  "sent_at": "2026-12-10",
+  "title": "Starlight Arena: AI 에이전트 레드팀 대회 (총상금 $50,000)"
+ },
  "https://dacon.io/competitions/official/236771/overview/description": {
   "end_date": "2026-11-02",
   "sent_at": "2026-10-29",
@@ -28,6 +43,11 @@
   "end_date": "2026-11-13",
   "sent_at": "2026-11-02",
   "title": "소재연구데이터 AI 활용 해커톤"
+ },
+ "https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026": {
+  "end_date": "2027-01-04",
+  "sent_at": "2026-12-10",
+  "title": "월간 해커톤: HUMAN IN THE LOOP"
  },
  "https://daker.ai/public/hackathons/jeju-ai-bigdata-agent-challenge": {
   "end_date": "2026-11-20",
