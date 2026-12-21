@@ -1,4 +1,9 @@
 {
+ "https://aicommunitydays.ai/hackathon/south-korea": {
+  "end_date": "2027-01-06",
+  "sent_at": "2026-12-21",
+  "title": "AICD Global Hackathon 2027: App + Agent (한국 예선)"
+ },
  "https://aifactory.space/ko/competitions/9326": {
   "end_date": "2026-12-21",
   "sent_at": "2026-12-10",
@@ -18,6 +23,11 @@
   "end_date": "2026-12-10",
   "sent_at": "2026-12-04",
   "title": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전 (국토안전관리원)"
+ },
+ "https://challenge.deepx.ai": {
+  "end_date": "2027-01-08",
+  "sent_at": "2026-12-21",
+  "title": "DEEPX NPU Physical AI Challenge 2027 : Make It Real"
  },
  "https://challenge.vibe-x.app/entrys": {
   "end_date": "2026-12-20",
@@ -184,6 +194,11 @@
   "sent_at": "2026-11-23",
   "title": "2026 SVC Seoul AI 해커톤 | 현대건설과 함께하는 주거생활 AI 아이디어"
  },
+ "https://openapi.kiwoom.com/m/hackathon/hackathonintro": {
+  "end_date": "2027-01-22",
+  "sent_at": "2026-12-21",
+  "title": "제1회 키움증권 AI 트레이딩 에이전트 해커톤"
+ },
  "https://prompt2026.sto.or.kr": {
   "end_date": "2026-11-29",
   "sent_at": "2026-11-19",
@@ -228,6 +243,11 @@
   "end_date": "2026-11-30",
   "sent_at": "2026-11-23",
   "title": "2026 창업도시 프로젝트 지역문제 해결형 AI활용 경진대회 (대구 로컬 AI 그라운드)"
+ },
+ "https://www.genrank.com/ko-kr/contest": {
+  "end_date": "2027-01-11",
+  "sent_at": "2026-12-21",
+  "title": "GenRank.com 개발·영상 공모전 2027 (총상금 1,000만원)"
  },
  "https://www.keit.re.kr/board.es?mid=a10301010000&bid=0009&act=view&list_no=128385": {
   "end_date": "2026-10-31",
