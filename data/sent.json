@@ -34,6 +34,11 @@
   "sent_at": "2026-12-07",
   "title": "매경 AladdinX AI 창업경진대회"
  },
+ "https://cloud9.devpost.com": {
+  "end_date": "2027-01-13",
+  "sent_at": "2026-12-31",
+  "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026"
+ },
  "https://cms.sjcu.ac.kr/artificial-intelligence/community/data.do?mode=view&articleno=138524": {
   "end_date": "2026-12-11",
   "sent_at": "2026-12-04",
@@ -99,6 +104,11 @@
   "sent_at": "2026-11-23",
   "title": "DevFest Cloud x Pangyo 2026"
  },
+ "https://event-us.kr/no1startrun/event/143187": {
+  "end_date": "2027-01-03",
+  "sent_at": "2026-12-31",
+  "title": "CAU AI 창업 해커톤"
+ },
  "https://form.naver.com/response/c0grjmtxx4w": {
   "end_date": "2026-12-06",
   "sent_at": "2026-11-30",
@@ -128,6 +138,11 @@
   "end_date": "2026-11-16",
   "sent_at": "2026-11-16",
   "title": "Korea Local Marketing Hackathon 2026"
+ },
+ "https://hackon.kr/e/1430a87b": {
+  "end_date": "2027-01-09",
+  "sent_at": "2026-12-31",
+  "title": "HACK:ON 겨울 AI 해커톤 온라인 부문"
  },
  "https://hackon.kr/e/1a32b615": {
   "end_date": "2026-10-31",
@@ -224,10 +239,20 @@
   "sent_at": "2026-12-04",
   "title": "2026 국가시범도시 AI 아이디어·기술 공모전"
  },
+ "https://twilio.devpost.com": {
+  "end_date": "2027-01-26",
+  "sent_at": "2026-12-31",
+  "title": "Twilio Voice AI Hackathon"
+ },
  "https://walla.my/v/tl4z1edix3efj11qyorr": {
   "end_date": "2027-01-02",
   "sent_at": "2026-12-14",
   "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회"
+ },
+ "https://weggle-plus.co.kr/wegglethon/2027-01": {
+  "end_date": "2027-01-23",
+  "sent_at": "2026-12-31",
+  "title": "위글톤 1월 · 작심삼일 해커톤"
  },
  "https://wma.co.kr/ax": {
   "end_date": "2026-11-20",
